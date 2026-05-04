@@ -3,7 +3,7 @@
 ## Nome: ##
 Maria Clara Florente Dalapria <br>
 
-## Atividade: LISTA DE FILMES COM ListView ## 
+## DESAFIO 2: LISTA DE FILMES INTERATIVA ## 
 LISTA DE FILMES ESCOLHIDOS:
 - O diabo vestre prada;
 - Senhor dos anéis;
@@ -14,13 +14,11 @@ LISTA DE FILMES ESCOLHIDOS:
 - Dragon Ball Z: A Batalha dos Deuses.
 
 ## Resumo da atividade: ##
-Para resolver esse problema, foi aplicada uma abordagem mais eficiente utilizando o ListView.builder, que constrói os itens sob demanda. Dessa forma, apenas os elementos visíveis na tela são renderizados, melhorando significativamente a performance da aplicação.
+Para resolver o problema de interatividade, foi implementado o comportamento de toque nos cards de filme utilizando o widget InkWell, que fornece feedback visual nativo do Material Design (efeito ripple).
 
 ## Implementações realizadas: ##
-- Foi criada a classe FilmeItem para representar cada filme, contendo título e imagem;
-- Foi desenvolvida uma interface utilizando ListView para exibir uma lista de filmes em formato de cards;
-- Cada item da lista apresenta uma imagem e o título do filme, organizados com widgets como Container, Column e Text;
-- As imagens foram configuradas como assets locais, sendo adicionadas ao projeto e declaradas no pubspec.yaml;
-- Foi utilizado o Image.asset para carregar as imagens corretamente dentro da aplicação;
-- A lista de filmes foi populada com múltiplos itens para simular um cenário mais realista;
-- Por fim, foi analisada a questão de desempenho, destacando a necessidade de utilizar o ListView.builder para construção eficiente de listas grandes.
+- Foi criada a classe FilmeItem com os campos titulo e imageUrl;
+- Foi desenvolvida uma interface utilizando ListView para exibir a lista de filmes em formato de cards, com imagem e título organizados com os widgets Container, Column e Text;
+- Foi adicionado o widget InkWell em cada card de filme, proporcionando feedback visual ao toque através do efeito ripple e exibindo um SnackBar com o nome do filme selecionado;
+- As imagens foram configuradas como assets locais, adicionadas ao projeto e declaradas no pubspec.yaml, sendo carregadas com o Image.asset;
+- Foi analisada a questão de desempenho, destacando a necessidade de utilizar o ListView.builder para construção eficiente de listas grandes.
